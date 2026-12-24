@@ -1,4 +1,4 @@
-<div align="center">
+<div align="left">
 
 # :wave: Hi there! I'm Alexandr Vernigorov
 
