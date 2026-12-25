@@ -1,6 +1,8 @@
-<div align="left">
+<table width="100%">
+<tr>
+<td align="left" valign="top">
 
-<img align="right" src="dedsec-boom.gif" width="200" alt="DedSec" />
+<div align="left">
 
 # :wave: Hi! I'm Alexandr Vernigorov
 
@@ -13,7 +15,12 @@
 
 </div>
 
-<br clear="right" />
+</td>
+<td align="right" valign="bottom">
+<img src="dedsec-boom.gif" width="200" alt="DedSec" />
+</td>
+</tr>
+</table>
 
 ## Technologies
 
