@@ -42,6 +42,6 @@
 ![ESLint](https://img.shields.io/badge/ESLint-4B32C3?style=flat-square&logo=eslint&logoColor=white)
 
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=DunkaL&layout=compact&hide=css,html)
+<!-- ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=DunkaL&layout=compact&hide=css,html)
 
-![Zheeeng's github stats](https://github-readme-stats.vercel.app/api?username=DunkaL&count_private=true&show_icons=true&theme=onedark)
+![Zheeeng's github stats](https://github-readme-stats.vercel.app/api?username=DunkaL&count_private=true&show_icons=true&theme=onedark) -->
