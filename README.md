@@ -1,7 +1,3 @@
-<table width="100%">
-<tr>
-<td align="left" valign="top">
-
 <div align="left">
 
 # :wave: Hi! I'm Alexandr Vernigorov
@@ -14,13 +10,6 @@
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/435421087010914306)
 
 </div>
-
-</td>
-<td align="right" valign="bottom">
-<img src="dedsec-boom.gif" width="200" alt="DedSec" />
-</td>
-</tr>
-</table>
 
 ## Technologies
 
@@ -56,3 +45,7 @@
 <!-- ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=DunkaL&layout=compact&hide=css,html)
 
 ![Zheeeng's github stats](https://github-readme-stats.vercel.app/api?username=DunkaL&count_private=true&show_icons=true&theme=onedark) -->
+
+<div align="right">
+<img src="dedsec-boom.gif" width="200" alt="DedSec" />
+</div>
