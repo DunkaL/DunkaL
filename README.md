@@ -46,6 +46,6 @@
 
 ![Zheeeng's github stats](https://github-readme-stats.vercel.app/api?username=DunkaL&count_private=true&show_icons=true&theme=onedark) -->
 
-<div align="right">
+<!-- <div align="right">
 <img src="dedsec-boom.gif" width="200" alt="DedSec" />
-</div>
+</div> -->
