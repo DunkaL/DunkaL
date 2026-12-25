@@ -1,6 +1,6 @@
 <div align="left">
 
-# :wave: Hi there! I'm Alexandr Vernigorov
+# :wave: Hi! I'm Alexandr Vernigorov
 
 **Frontend-developer · React / TypeScript**
 
